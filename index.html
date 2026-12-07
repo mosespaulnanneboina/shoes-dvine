@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>D’VINE Shoes — New Hafeezpet, Hyderabad</title>
+<link rel="stylesheet" href="css/style.css"></head><body>
+
+<nav><div class="wrap"><a href="#top" class="logo"><img class="lg" alt="">D’VINE <b>Shoes</b></a>
+<div class="links"><a href="#shop">Shop</a><a href="#compare">Compare</a><a href="#match">Find My Pair</a><a href="#consult">Consult</a><a href="#store">Visit Store</a></div>
+<button class="cartbtn" onclick="cart(1)">Cart<span id="cc">0</span></button></div></nav>
+
+<header class="hero" id="top"><div class="wrap">
+<div><div class="eyebrow">Nike · Adidas · Puma · Bata</div>
+<h1>Every brand.<br>Every <em>step.</em></h1>
+<p>Men, women and kids — sports, casual and formal. Order any brand online, get it delivered, or collect it at our store. Top quality, assured.</p>
+<a href="#shop" class="btn">Shop the collection</a> <a href="#match" class="btn ghost">Find my pair</a>
+<div class="stats"><div><b>4</b><span>Top brands</span></div><div><b>100%</b><span>Quality assured</span></div><div><b>360°</b><span>Product view</span></div></div></div>
+<div class="stage"><div class="blob"></div><div class="float" id="heroShoe"></div></div></div></header>
+
+<div class="marq"><div id="mq"></div></div>
+
+<section><div class="wrap reveal"><div class="eyebrow">Why D’VINE Shoes</div><h2>Built around your comfort.</h2>
+<div class="feats">
+<div class="feat"><div class="ic">👟</div><h4>All brands, all sizes</h4><p>Any brand can be ordered — if it is not on the shelf, we get it for you.</p></div>
+<div class="feat"><div class="ic">✅</div><h4>Assured quality</h4><p>Every pair is checked before it reaches you.</p></div>
+<div class="feat"><div class="ic">🏬</div><h4>Click &amp; collect</h4><p>Order online, pick up at the store, try before you leave.</p></div>
+<div class="feat"><div class="ic">💬</div><h4>Expert consultation</h4><p>Not sure what fits? Talk to us on WhatsApp.</p></div>
+</div></div></section>
+
+<section id="shop" class="dark"><div class="wrap">
+<div class="reveal"><div class="eyebrow">The Collection</div><h2>Find your fit.</h2><p class="sub">Browse our in-store pairs and featured brand models. Any other brand or model can be ordered on request.</p></div>
+<div class="filters">
+<div class="fgrp"><small>Brand</small><span id="fb"></span></div></div>
+<div class="filters" style="margin-top:0"><div class="fgrp"><small>For</small><span id="ff"></span></div></div>
+<div class="filters" style="margin-top:0"><div class="fgrp"><small>Type</small><span id="ft"></span></div></div>
+<div class="grid" id="grid"></div></div></section>
+
+<section id="compare"><div class="wrap reveal">
+<div class="eyebrow">Sneaker Comparison</div><h2>Two pairs. One clear winner.</h2>
+<p class="sub">Pick from our catalogue or paste a product link (Nike, Adidas, Puma, Bata…) — we match the shoe and put them side by side.</p>
+<div class="cmpbox">
+<div class="slot"><b>Shoe A</b><select id="sa"></select><input id="la" placeholder="…or paste a product link"><div class="pv" id="pa"></div></div>
+<div class="slot"><b>Shoe B</b><select id="sb"></select><input id="lb" placeholder="…or paste a product link"><div class="pv" id="pb"></div></div></div>
+<div style="text-align:center;margin-top:22px"><button class="btn" onclick="cmp()">Compare side by side</button></div>
+<div class="tbl" id="tbl"></div></div></section>
+
+<section id="match" class="dark"><div class="wrap reveal">
+<div class="eyebrow">Personalised Recommendation</div><h2>Six questions. Your perfect pair.</h2>
+<div class="quiz"><div class="bar"><i id="qb"></i></div><div id="qa"></div></div></div></section>
+
+<section id="consult"><div class="wrap reveal">
+<div class="eyebrow">Consultation</div><h2>Talk to a shoe expert.</h2>
+<p class="sub">Tell us what you need — fit, brand, budget, foot pain, bulk orders — and we reply on WhatsApp.</p>
+<div class="f"><input id="cn" placeholder="Your name"><select id="ct"><option>Sizing &amp; fit advice</option><option>Brand / model suggestion</option><option>Bulk / custom order</option><option>Foot comfort / medical need</option><option>Other</option></select><textarea id="cm" rows="3" placeholder="Tell us a little more…"></textarea>
+<button class="btn" style="margin-top:10px" onclick="consult()">Consult on WhatsApp</button></div></div></section>
+
+<section id="store" class="dark"><div class="wrap store">
+<div class="reveal gal"><img class="a" id="g1" alt="D’VINE Shoes storefront"><img class="b" id="g2" alt="Shoe wall"><img class="c" id="g3" alt="Nike display"></div>
+<div class="reveal"><div class="eyebrow">Visit Us</div><h2>Try them on in store.</h2>
+<ul class="ls"><li>📍 D’VINE Shoes (by Fit. Armaan) — Collection &amp; Accessories, New Hafeezpet, Hyderabad</li><li>🛍️ Order online, collect from the store</li><li>📞 WhatsApp: +91 70753 12352</li></ul>
+<a class="btn" target="_blank" rel="noopener" href="https://maps.app.goo.gl/G591xDKvGFeH3cqJ9">Open in Google Maps</a></div></div></section>
+
+<footer><div class="wrap"><div><div class="logo" style="color:#fff"><img class="lg" alt="">D’VINE <b>Shoes</b></div><p style="margin-top:8px">Footwear for everyone — every brand, top quality, assured.</p></div>
+<div><h5>Shop</h5>Men<br>Women<br>Kids</div><div><h5>Contact</h5>WhatsApp 7075312352<br>Store pickup available</div>
+<div class="acad">This is only a website for academic purposes.</div></div></footer>
+
+<div class="ov" id="ov" onclick="if(event.target==this)closeM()"><div class="modal" id="modal"></div></div>
+<div class="drawer" id="dr"><div class="dh"><b style="font-size:18px">Your cart</b><button onclick="cart(0)" style="font-size:22px">×</button></div><div class="db" id="cl"></div>
+<div class="df"><div style="display:flex;justify-content:space-between"><span>Total</span><b id="tot">₹0</b></div>
+<input id="on" placeholder="Your name"><input id="op" type="tel" placeholder="Your phone number"><select id="om" onchange="adr.style.display=this.value=='Home delivery'?'block':'none'"><option>Home delivery</option><option>Store pickup</option></select>
+<input id="adr" placeholder="Delivery address"><button class="wa" onclick="order()">💬 Order via WhatsApp</button><a id="wl" class="wa" target="_blank" rel="noopener" style="display:none;text-align:center;font-size:13px">WhatsApp didn’t open? Tap here</a></div></div>
+<div class="toast" id="toast"></div>
+
+<script src="js/images.js"></script>
+<script src="js/app.js"></script></body></html>
